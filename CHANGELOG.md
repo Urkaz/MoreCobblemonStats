@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.1.1](https://github.com/Urkaz/MoreCobblemonStats/compare/v1.1.0...v1.1.1) (2026-12-21)
+
+
+### Bug Fixes
+
+* Shadowed Hearts dependencies ([7fb4c6d](https://github.com/Urkaz/MoreCobblemonStats/commit/7fb4c6d3ab2ec0aed43a76dffa4f17a9a3e3b9e1))
+
 ## [1.1.0](https://github.com/Urkaz/MoreCobblemonStats/compare/v1.0.0...v1.1.0) (2026-04-19)
 
 
