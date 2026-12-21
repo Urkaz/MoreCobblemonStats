@@ -29,8 +29,8 @@ subprojects {
     def isLocalBuild = !isCiBuild
 
     version = isLocalBuild ?
-            getNextSnapshotVersion(versionProps['mod_version'] as String, project.minecraft_version) :
-            getThisVersion(versionProps['mod_version'] as String, project.minecraft_version)
+            getNextSnapshotVersion(versionProps['mod_version'] as String, project.cobblemon_display_version, project.minecraft_version) :
+            getThisVersion(versionProps['mod_version'] as String, project.cobblemon_display_version, project.minecraft_version)
     println "Building version: $version"
 
     base {
@@ -126,14 +126,14 @@ subprojects {
     }
 }
 
-static def getNextSnapshotVersion(String version, String minecraft_version) {
+static def getNextSnapshotVersion(String version, String cobblemon_version, String minecraft_version) {
     def parts = version.tokenize('.').collect { it.toInteger() }
     parts[2] += 1 // Increment PATCH
-    return "${parts.join('.')}-mc${minecraft_version}-SNAPSHOT"
+    return "${parts.join('.')}-cb${cobblemon_version}-mc${minecraft_version}-SNAPSHOT"
 }
 
-static def getThisVersion(String version, String minecraft_version) {
-    return "${version}-mc${minecraft_version}"
+static def getThisVersion(String version, String cobblemon_version, String minecraft_version) {
+    return "${version}-cb${cobblemon_version}-mc${minecraft_version}"
 }
 
 ext {
