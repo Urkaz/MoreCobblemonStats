@@ -119,7 +119,7 @@ side = "BOTH"
 [[dependencies.more_cobblemon_stats]]
 modId = "shadowedhearts"
 type = "optional"
-versionRange = "[1.0.6, )"
+versionRange = "[1.0.6-SNAPSHOT, )"
 ordering = "AFTER"
 side = "BOTH"
 

@@ -42,7 +42,7 @@
     "cobblemonresearchtasks": ">=2.0",
     "pokebike": ">=1.8",
     "rustlingspots": ">=2.0.1",
-    "shadowedhearts": ">=1.0.6"
+    "shadowedhearts": ">=1.0.6-Hotfix-SNAPSHOT"
   },
   "custom": {
     "modmenu": {
