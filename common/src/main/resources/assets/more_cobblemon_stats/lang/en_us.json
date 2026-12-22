@@ -20,6 +20,8 @@
   "stat.cobblemon_quick_battle.quick_battles_total": "Pokémon Quick Battles",
   "stat.cobblemon_quick_battle.quick_battles_won": "Pokémon Quick Battles Won",
   "stat.cobblemon_quick_battle.quick_battles_lost": "Pokémon Quick Battles Lost",
+  "stat.cobblemon_mega_showdown.pokemon_dynamaxed": "Pokémon Dynamaxed",
+  "stat.cobblemon_mega_showdown.ultra_burst_used": "Pokémon Ultra Burst Used",
   "stat.rustlingspots.rustling_spots_examined": "Rustling Spots Examined",
   "stat.cobblemonmarks.pokemon_marks_obtained": "Pokémon Marks Obtained",
   "stat.cobblemon_ultrabeast.ultra_wormholes_entered": "Ultra Wormholes Entered",
