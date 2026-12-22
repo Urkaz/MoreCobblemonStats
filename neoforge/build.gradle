@@ -57,7 +57,8 @@ dependencies {
     include 'com.github.Fallen-Breath.conditional-mixin:conditional-mixin-neoforge:0.6.4'
 
     // Mandatory dependencies
-    modImplementation "com.cobblemon:neoforge:${project.cobblemon_version}"
+    modCompileOnly "com.cobblemon:neoforge:${project.cobblemon_version}"
+    modLocalRuntime "com.cobblemon:neoforge:${project.cobblemon_runtime_version}"
 
     // Mods that we use as dependencies, needed only during compilation
     modCompileOnly "maven.modrinth:cobbledollars:${project.cobbledollars_modrinth_neoforge}"

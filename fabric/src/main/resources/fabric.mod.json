@@ -30,9 +30,9 @@
   },
   "suggests": {
     "cobbledollars": ">=2.0.0",
-    "cobblesafari": ">=0.4.1",
+    "cobblesafari": ">=0.3.5",
     "cobblemon_quick_battle": ">=1.3.8",
-    "cobblemon_mega_showdown": ">=1.3.3",
+    "cobblemon_mega_showdown": ">=1.1.2",
     "cobblemon_battle_tower": ">=1.10.24",
     "cobblemon_expeditions": ">=1.8.3",
     "cobblemon_snap": ">=1.1.2",
@@ -41,7 +41,7 @@
     "cobblemonmarks": ">=1.0.3",
     "cobblemonresearchtasks": ">=2.0",
     "pokebike": ">=4.1.1",
-    "rustlingspots": ">=6.1.2",
+    "rustlingspots": ">=5.0",
     "shadowedhearts": ">=2.0.1"
   },
   "custom": {
