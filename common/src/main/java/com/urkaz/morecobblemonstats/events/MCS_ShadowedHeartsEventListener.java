@@ -4,7 +4,7 @@ import com.cobblemon.mod.common.api.battles.model.PokemonBattle;
 import com.cobblemon.mod.common.api.events.CobblemonEvents;
 import com.cobblemon.mod.common.battles.BattleRegistry;
 import com.cobblemon.mod.common.pokemon.Pokemon;
-import com.jayemceekay.shadowedhearts.PokemonAspectUtil;
+import com.jayemceekay.shadowedhearts.common.shadow.ShadowAspectUtil;
 import com.urkaz.morecobblemonstats.MCS_Platform;
 import com.urkaz.morecobblemonstats.MoreCobblemonStats;
 import com.urkaz.morecobblemonstats.stats.MCS_Stats;
@@ -22,7 +22,7 @@ public class MCS_ShadowedHeartsEventListener {
             Pokemon pokemon = event.getPokemon();
             ServerPlayer player = event.getPlayer();
 
-            if (PokemonAspectUtil.hasShadowAspect(pokemon)) {
+            if (ShadowAspectUtil.hasShadowAspect(pokemon)) {
 
                 // Try to get the current battle to identify if the captured Pokémon is from a Trainer
                 boolean vsNPC = false;

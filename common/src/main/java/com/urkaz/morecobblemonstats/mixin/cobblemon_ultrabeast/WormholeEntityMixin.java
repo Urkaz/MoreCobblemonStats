@@ -2,7 +2,7 @@ package com.urkaz.morecobblemonstats.mixin.cobblemon_ultrabeast;
 
 import com.urkaz.morecobblemonstats.stats.MCS_Stats;
 import com.urkaz.morecobblemonstats.stats.cobblemon_ultrabeast.MCS_CobblemonUltraBeastStats;
-import dev.darcosse.ultrabeasts.fabric.entity.WormholeEntity;
+import dev.darcosse.ultrabeasts.entity.WormholeEntity;
 import me.fallenbreath.conditionalmixin.api.annotation.Condition;
 import me.fallenbreath.conditionalmixin.api.annotation.Restriction;
 import net.minecraft.server.level.ServerPlayer;

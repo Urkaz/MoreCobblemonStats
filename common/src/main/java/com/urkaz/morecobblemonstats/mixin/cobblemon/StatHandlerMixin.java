@@ -30,8 +30,8 @@ public class StatHandlerMixin {
         AtomicInteger seen = new AtomicInteger();
         Map<ResourceLocation, SpeciesDexRecord> speciesRecords = Cobblemon.playerDataManager.getPokedexData(instance.getUUID()).getSpeciesRecords();
         speciesRecords.values().forEach(dexRecord -> {
-            if (dexRecord.getKnowledge() == PokedexEntryProgress.CAUGHT) caught.getAndIncrement();
-            if (dexRecord.getKnowledge().ordinal() >= PokedexEntryProgress.ENCOUNTERED.ordinal()) seen.getAndIncrement();
+            if (dexRecord.getKnowledge() == PokedexEntryProgress.OWNED) caught.getAndIncrement();
+            if (dexRecord.getKnowledge().ordinal() >= PokedexEntryProgress.SEEN.ordinal()) seen.getAndIncrement();
         });
 
         ((ServerPlayerExtensions) instance).mcs$setStat(resourceLocation, caught.intValue());

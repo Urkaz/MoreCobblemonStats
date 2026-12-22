@@ -2,7 +2,7 @@ package com.urkaz.morecobblemonstats.mixin.shadowedhearts;
 
 import com.cobblemon.mod.common.api.battles.model.PokemonBattle;
 import com.cobblemon.mod.common.battles.BattleRegistry;
-import com.jayemceekay.shadowedhearts.snag.SnagEvents;
+import com.jayemceekay.shadowedhearts.common.snag.SnagEvents;
 import com.llamalad7.mixinextras.injector.wrapoperation.Operation;
 import com.llamalad7.mixinextras.injector.wrapoperation.WrapOperation;
 import com.urkaz.morecobblemonstats.stats.shadowedhearts.MCS_ShadowedHeartsStats;
