@@ -20,7 +20,7 @@ public class SpotRewardResolverMixin {
     @Inject(
             method = "resolve",
             at = @At(value = "INVOKE",
-                    target = "Lnet/minecraft/server/level/ServerLevel;sendParticles(Lnet/minecraft/core/particles/ParticleOptions;DDDIDDDD)I")
+                    target = "Lnet/levelscraft7/rustlingspots/spot/RustlingSpotStatsService;recordSpotConsumed(Lnet/minecraft/server/level/ServerLevel;Ljava/util/UUID;Z)V")
     )
     private static void mcs$resolveRustlingSpot(ServerLevel level, ServerPlayer player, RustlingSpot spot, CallbackInfo ci) {
         player.awardStat(MCS_Stats.getStat(MCS_RustlingSpotsStats.RUSTLING_SPOTS_EXAMINED));
