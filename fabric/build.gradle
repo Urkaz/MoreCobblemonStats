@@ -54,6 +54,8 @@ dependencies {
     modCompileOnly "maven.modrinth:cobblemon-wonder-trade:${project.wondertrade_modrinth_fabric}"
     modCompileOnly "curse.maven:cobblemon-marks-quests-1469388:${project.marksquests_curseforge_fabric}"
     modCompileOnly "curse.maven:cobblemon-ultra-beasts-1333072:${project.ultrabeasts_curseforge_fabric}"
+    // Needed on the compile classpath so Loom can resolve PokeBike's GeoEntityRenderer hierarchy when remapping
+    modCompileOnly "software.bernie.geckolib:geckolib-fabric-${project.minecraft_version}:${project.geckolib_version}"
 
     // The same mods above, but in runtime for testing them
     modLocalRuntime "maven.modrinth:cobbledollars:${project.cobbledollars_modrinth_fabric}"
@@ -87,6 +89,10 @@ dependencies {
     modLocalRuntime("org.xerial:sqlite-jdbc:3.46.0.0") {
         exclude group: 'org.slf4j'
     }
+
+    // ShadowedHearts bundles this via Fabric JarInJar (META-INF/jars/obj-0.4.0.jar), but the
+    // dev environment doesn't extract it, so its OBJ model loading fails at runtime without it.
+    modLocalRuntime "de.javagl:obj:0.4.0"
 }
 
 processResources {
