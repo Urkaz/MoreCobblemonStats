@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.1.2](https://github.com/Urkaz/MoreCobblemonStats/compare/v1.1.1...v1.1.2) (2026-12-22)
+
+
+### Bug Fixes
+
+* Add Mega Showdown missing texts ([38ec596](https://github.com/Urkaz/MoreCobblemonStats/commit/38ec596322be33449c4df6f452e6daed8a1314a7))
+
 ## [1.1.1](https://github.com/Urkaz/MoreCobblemonStats/compare/v1.1.0...v1.1.1) (2026-12-21)
 
 
