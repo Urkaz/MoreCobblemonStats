@@ -28,11 +28,6 @@ jobs:
       - name: Set Gradle Wrapper Permissions
         run: chmod +x ./gradlew
 
-      - name: Maven Publish
-        run: ./gradlew publish --stacktrace
-        env:
-          urkaz_maven_pass: ${{ secrets.URKAZ_MAVEN_PASS }}
-
       - name: Curseforge & Modrinth Publish
         run: ./gradlew publishMods --stacktrace
         env:
