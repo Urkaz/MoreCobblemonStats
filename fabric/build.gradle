@@ -45,7 +45,6 @@ dependencies {
     modCompileOnly "maven.modrinth:cobblemon-quick-battle:${project.quickbattle_modrinth_fabric}"
     modCompileOnly "maven.modrinth:cobblemon-mega-showdown:${project.megashowdown_modrinth_fabric}"
     modCompileOnly "maven.modrinth:cobblemon-rustling-spots:${project.rustlingspots_modrinth_fabric}"
-    modCompileOnly "maven.modrinth:cobblemonraiddens:${project.raiddens_modrinth_fabric}"
     modCompileOnly "maven.modrinth:cobblemon-research-tasks:${project.researchtasks_modrinth_fabric}"
     modCompileOnly "maven.modrinth:cobblemon-snap:${project.snap_modrinth_fabric}"
     modCompileOnly "maven.modrinth:pokebike:${project.pokebike_modrinth_fabric}"
@@ -62,7 +61,6 @@ dependencies {
     modLocalRuntime "maven.modrinth:cobblemon-quick-battle:${project.quickbattle_modrinth_fabric}"
     modLocalRuntime "maven.modrinth:cobblemon-mega-showdown:${project.megashowdown_modrinth_fabric}"
     modLocalRuntime "maven.modrinth:cobblemon-rustling-spots:${project.rustlingspots_modrinth_fabric}"
-    modLocalRuntime "maven.modrinth:cobblemonraiddens:${project.raiddens_modrinth_fabric}"
     modLocalRuntime "maven.modrinth:cobblemon-research-tasks:${project.researchtasks_modrinth_fabric}"
     modLocalRuntime "maven.modrinth:cobblemon-snap:${project.snap_modrinth_fabric}"
     modLocalRuntime "maven.modrinth:pokebike:${project.pokebike_modrinth_fabric}"
@@ -85,7 +83,6 @@ dependencies {
     modLocalRuntime "software.bernie.geckolib:geckolib-fabric-${project.minecraft_version}:${project.geckolib_version}"
     modLocalRuntime "me.shedaniel.cloth:cloth-config-fabric:${project.clothconfig_fabric}"
     modLocalRuntime "fuzs.forgeconfigapiport:forgeconfigapiport-fabric:${project.forgeconfigapi_version}"
-    modLocalRuntime "maven.modrinth:special-model-loader:${project.specialmodelloader_version}"
     modLocalRuntime("org.xerial:sqlite-jdbc:3.46.0.0") {
         exclude group: 'org.slf4j'
     }
