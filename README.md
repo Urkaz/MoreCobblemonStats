@@ -59,7 +59,7 @@
     * Expeditions With Partial Result
     * Expeditions With Great Result
     * Expeditions With Successful Result
-* [Cobblemon: Shadowed Hearts (2.0.1)](https://modrinth.com/mod/cobblemon-shadowedhearts)
+* [Cobblemon: Shadowed Hearts (2.0.1)](https://modrinth.com/mod/cobblemon-shadowed-hearts)
     * Shadow Pokémon Defeated
     * Shadow Pokémon Caught
     * Shadow Pokémon Purified
@@ -108,7 +108,7 @@ The mod also adds a few fixes and ehnacements to other Cobblemon addons to impro
     * Correctly handles evolution through UI with the Pokémon inside the PokéBall.
 * [Cobblemon Wonder Trade (1.2.2)](https://modrinth.com/mod/cobblemon-wonder-trade)
     * Awards cobblemon:traded stat.
-* [Cobblemon: Shadowed Hearts (2.0.1)](https://modrinth.com/mod/cobblemon-shadowedhearts)
+* [Cobblemon: Shadowed Hearts (2.0.1)](https://modrinth.com/mod/cobblemon-shadowed-hearts)
     * Added an extra check to only trigger Snag if it's a Trainer Pokémon.
 * [Cobblemon Snap (1.1.3)](https://modrinth.com/mod/cobblemon-snap)
     * Records Pokémon captured in photos as "Seen" in the base Cobblemon Pokédex.

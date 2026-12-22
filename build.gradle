@@ -222,7 +222,7 @@ ext {
             ],
             [
                     curseforge: "cobblemon-shadowed-hearts",
-                    modrinth  : "cobblemon-shadowedhearts",
+                    modrinth  : "cobblemon-shadowed-hearts",
                     required  : false
             ],
             [
