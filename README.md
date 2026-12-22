@@ -19,7 +19,7 @@
 * [Cobbledollars (2.0.0+Beta-6.1)](https://modrinth.com/mod/cobbledollars)
     * Cobbledollars Earned
     * Cobbledollars Lost
-* [CobbleSafari (0.4.1)](https://modrinth.com/mod/cobblesafari)
+* [CobbleSafari (0.3.5)](https://modrinth.com/mod/cobblesafari)
     * Hoopa Rings Traversed
     * Safari Expeditions
     * Underground Treasures Found
@@ -32,10 +32,10 @@
     * Pokémon Quick Battles
     * Pokémon Quick Battles Won
     * Pokémon Quick Battles Started
-* [Cobblemon Mega Showdown (1.3.3)](https://modrinth.com/mod/cobblemon-mega-showdown)
+* [Cobblemon Mega Showdown (1.1.2)](https://modrinth.com/mod/cobblemon-mega-showdown)
     * Pokémon Dynamaxed
     * Pokémon Ultra Burst Used
-* [Cobblemon Rustling Spots (6.1.2)](https://modrinth.com/mod/cobblemon-rustling-spots)
+* [Cobblemon Rustling Spots (5.0)](https://modrinth.com/mod/cobblemon-rustling-spots)
     * Rustling Spots Examined
 * [Cobblemon Marks Quests (1.0.3)](https://www.curseforge.com/minecraft/mc-mods/cobblemon-marks-quests/)
     * Pokémon Marks Obtained
@@ -99,7 +99,7 @@ The mod also adds a few fixes and ehnacements to other Cobblemon addons to impro
 
 * [Cobblemon (1.8.0+1.21.1)](https://modrinth.com/mod/cobblemon)
     * Fixed cobblemon:dex_entries stat incrementing twice on each new entry registered.
-* [CobbleSafari (0.4.1)](https://modrinth.com/mod/cobblesafari)
+* [CobbleSafari (0.3.5)](https://modrinth.com/mod/cobblesafari)
     * Incubators count for "Pokémon Eggs Hatched".
     * Wild Eggs count for "Pokémon Eggs Collected"
 * [Cobblemon Quick Battle (1.3.8)](https://modrinth.com/mod/cobblemon-quick-battle)
