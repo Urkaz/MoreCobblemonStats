@@ -1,6 +1,6 @@
 ![logo](https://raw.githubusercontent.com/Urkaz/MoreCobblemonStats/refs/heads/main/external_resources/more_cobblemon_stats.png)
 
-> **Note for Modrinth Users:** The mod will suggest specific versions for all dependencies, but you can update them to newer versions if needed!
+> **Note for Modrinth Users:** When installing, the mod will suggest specific versions for all dependencies, but you can update them to newer versions if needed!
 
 ## New Stats
 
@@ -94,7 +94,7 @@ FTB Quests native integration with "Stat" quest type:
 
 ## Compatibility Enhancements
 
-The mod also adds a few fixes and ehnacements to other Cobblemon addons to improve the compatibility between them.
+The mod also adds a few fixes and enhancements to other Cobblemon addons to improve the compatibility between them.
 
 <details>
 <summary>Enhancements</summary>
@@ -115,5 +115,30 @@ The mod also adds a few fixes and ehnacements to other Cobblemon addons to impro
 * [Cobblemon Snap](https://modrinth.com/mod/cobblemon-snap)
     * Records Pokémon captured in photos as "Seen" in the base Cobblemon Pokédex.
     * Fixes incorrect shiny odd calculation for Research Bonuses. _(Snap <=1.1.2 only)_
+
+</details>
+
+## Cobblemon 1.7 Compatible Versions
+
+This mod targets Cobblemon 1.8. If you are still on Cobblemon 1.7, use the `cb1.7.3` releases with the following dependency versions instead:
+
+<details>
+<summary>Cobblemon 1.7.3 Dependency Versions</summary>
+
+* [Cobblemon (>=1.7.3 <1.8.0)](https://modrinth.com/mod/cobblemon)
+* [Cobbledollars (>=2.0.0+Beta-6.1)](https://modrinth.com/mod/cobbledollars)
+* [CobbleSafari (<=0.3.4)](https://modrinth.com/mod/cobblesafari)
+* [Cobblemon Quick Battle (>=1.3.8)](https://modrinth.com/mod/cobblemon-quick-battle)
+* [Cobblemon Mega Showdown (>=1.9.9)](https://modrinth.com/mod/cobblemon-mega-showdown)
+* [Cobblemon Rustling Spots (<=4.3)](https://modrinth.com/mod/cobblemon-rustling-spots)
+* [Cobblemon Marks Quests (<=1.0.2)](https://www.curseforge.com/minecraft/mc-mods/cobblemon-marks-quests/)
+* [Cobblemon: Research Tasks (>=2.0)](https://modrinth.com/mod/cobblemon-research-tasks) (Fabric Only)
+* [Cobblemon Ultra-Beasts (<=3.1)](https://www.curseforge.com/minecraft/mc-mods/cobblemon-ultra-beasts) (Fabric Only)
+* [Cobblemon Snap (>=1.1.2)](https://modrinth.com/mod/cobblemon-snap)
+* [PokeBike (>4)](https://modrinth.com/mod/pokebike)
+* [Cobblemon Expeditions (>=1.8.3)](https://modrinth.com/mod/cobblemon_expeditions)
+* [Cobblemon: Shadowed Hearts (=1.0.6-Hotfix-SNAPSHOT Fabric / =1.0.6-SNAPSHOT NeoForge)](https://modrinth.com/mod/cobblemon-shadowed-hearts)
+* [Cobblemon Battle Tower (>=1.11.24)](https://modrinth.com/mod/cobblemon-battle-tower)
+* [Cobblemon Wonder Trade (>=1.2.2)](https://modrinth.com/mod/cobblemon-wonder-trade)
 
 </details>
