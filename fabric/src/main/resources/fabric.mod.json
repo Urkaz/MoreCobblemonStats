@@ -25,7 +25,7 @@
     "minecraft": "1.21.1",
     "java": ">=21",
     "fabric-api": "*",
-    "architectury": ">=13.0.8",
+    "architectury": ">=13.0.12",
     "cobblemon": ">=1.8.0"
   },
   "suggests": {
@@ -33,9 +33,9 @@
     "cobblesafari": ">=0.3.5",
     "cobblemon_quick_battle": ">=1.3.8",
     "cobblemon_mega_showdown": ">=1.1.2",
-    "cobblemon_battle_tower": ">=1.10.24",
+    "cobblemon_battle_tower": ">=1.11.24",
     "cobblemon_expeditions": ">=1.8.3",
-    "cobblemon_snap": ">=1.1.2",
+    "cobblemon_snap": ">=1.1.3",
     "cobblemon_ultrabeast": ">=4.2",
     "cobblemon_wonder_trade": ">=1.2.2",
     "cobblemonmarks": ">=1.0.3",
