@@ -12,6 +12,18 @@
 
 * Correctly calculate Encountered stat on each Pokédex scan ([5785fec](https://github.com/Urkaz/MoreCobblemonStats/commit/5785feca087527b299f7058cfc55aab19ef06a8b))
 
+## [1.2.0](https://github.com/Urkaz/MoreCobblemonStats/compare/v1.1.2...v1.2.0) (2026-12-23)
+
+
+### Features
+
+* Upgrade all mods to latest version availabe of Cobblemon 1.7.3 ([e1676e5](https://github.com/Urkaz/MoreCobblemonStats/commit/e1676e5082ebac5a6f800f3305d16aff2311d5df))
+
+
+### Bug Fixes
+
+* Correctly calculate Encountered stat on each Pokédex scan ([5785fec](https://github.com/Urkaz/MoreCobblemonStats/commit/5785feca087527b299f7058cfc55aab19ef06a8b))
+
 ## [1.1.2](https://github.com/Urkaz/MoreCobblemonStats/compare/v1.1.1...v1.1.2) (2026-12-22)
 
 
