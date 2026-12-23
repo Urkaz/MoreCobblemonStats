@@ -1,4 +1,4 @@
-{
+﻿{
   "required": true,
   "package": "com.urkaz.morecobblemonstats.mixin",
   "plugin": "com.urkaz.morecobblemonstats.mixin.MCS_MixinConfigPlugin",
@@ -9,6 +9,7 @@
     "cobbledollars.PlayerExtensionKtMixin",
     "cobblemon.EmptyPokeBallEntityMixin",
     "cobblemon.PokeBallItemMixin",
+    "cobblemon.PokedexManagerMixin",
     "cobblemon.StatHandlerMixin",
     "cobblemon_battle_tower.BattleTowerManagerMixin",
     "cobblemon_expeditions.CancelExpeditionHandlerMixin",
