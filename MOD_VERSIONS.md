@@ -12,7 +12,20 @@ Each time the mod needs to be updated:
 
 It the update is to a new major Cobblemon version (like 1.7 -> 1.8):
 
-* Create a new branch for the old version.
+* Create a new branch for the old version (eg. cb1.7).
+* Update release-please-config.json with:
+```
+{
+  "release-type": "simple",
+  "include-component-in-tag": true,    <- this!
+  "packages": {
+    ".": {
+      "component": "cb1.7",            <- and this!
+      "extra-files": ["gradle-version.properties"]
+    }
+  }
+}
+  ```
 * Update all mods all "Runtime Versions" to the latest available for that Cobblemon release.
 * Update all version ranges where needed (some mods may need now pinned versions, while others will need <= instead of >=).
 
