@@ -1,5 +1,22 @@
 # Changelog
 
+## [2.0.0](https://github.com/Urkaz/MoreCobblemonStats/compare/v1.1.1...v2.0.0) (2026-12-23)
+
+
+### ⚠ BREAKING CHANGES
+
+* Update to Cobblemon 1.8
+
+### Features
+
+* Update to Cobblemon 1.8 ([b9f6616](https://github.com/Urkaz/MoreCobblemonStats/commit/b9f6616bd052832d6fb7597ca25ac28f675b4ebf))
+
+
+### Bug Fixes
+
+* Fix broken Mixins after upgrade ([a4ab72f](https://github.com/Urkaz/MoreCobblemonStats/commit/a4ab72f0382e8be5e5792f4bda4cf9e2937e87ab))
+* Fix more broken mixins after upgrading ([bb2d09a](https://github.com/Urkaz/MoreCobblemonStats/commit/bb2d09a0cfce3a56d24a0407da15a188cc271a08))
+
 ## [1.2.0](https://github.com/Urkaz/MoreCobblemonStats/compare/v1.1.2...v1.2.0) (2026-12-23)
 
 
