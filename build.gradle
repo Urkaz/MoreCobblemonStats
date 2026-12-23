@@ -165,38 +165,47 @@ ext {
             ],
             [
                     id      : "cobblemon",
+                    version : rootProject.cobblemon_display_version,
                     required: true
             ],
             [
                     id      : "cobbledollars",
+                    version : rootProject.cobbledollars_display_version,
                     required: false
             ],
             [
                     id      : "cobblemon-quick-battle",
+                    version : rootProject.quickbattle_display_version,
                     required: false
             ],
             [
                     id      : "cobblemon-mega-showdown",
+                    version : rootProject.megashowdown_display_version,
                     required: false
             ],
             [
                     id      : "cobblemon-snap",
+                    version : rootProject.snap_display_version,
                     required: false
             ],
             [
                     id      : "pokebike",
+                    version : rootProject.pokebike_display_version,
                     required: false
             ],
             [
                     id      : "cobblemon-battle-tower",
+                    version : rootProject.battletower_display_version,
                     required: false
             ],
             [
                     id      : "cobblemon-wonder-trade",
+                    version : rootProject.wondertrade_display_version,
                     required: false
             ],
             [
                     id          : "cobblesafari",
+                    version     : rootProject.cobblesafari_display_version,
                     onlyPlatform: "modrinth",
                     required    : false
             ],
@@ -214,20 +223,24 @@ ext {
             [
                     curseforge: "rustling-spots",
                     modrinth  : "cobblemon-rustling-spots",
+                    version   : rootProject.rustlingspots_display_version,
                     required  : false
             ],
             [
                     curseforge: "cobblemon-expeditions",
                     modrinth  : "cobblemon_expeditions",
+                    version   : rootProject.expeditions_display_version,
                     required  : false
             ],
             [
                     curseforge: "cobblemon-shadowed-hearts",
                     modrinth  : "cobblemon-shadowed-hearts",
+                    version   : [fabric: rootProject.shadowedhearts_display_version_fabric, neoforge: rootProject.shadowedhearts_display_version_neoforge],
                     required  : false
             ],
             [
                     id        : "cobblemon-research-tasks",
+                    version   : rootProject.researchtasks_display_version,
                     onlyLoader: "fabric",
                     required  : false
             ]
@@ -240,17 +253,27 @@ ext {
             if (d.onlyLoader && d.onlyLoader != loader) return
             if (d.excludeLoader && d.excludeLoader == loader) return
 
-            def id = d[platform] ?: d.id
-            if (!id) return
+            def depId = d[platform] ?: d.id
+            if (!depId) return
 
-            if (d.version) {
-                id = "${id}:${d.version}"
-            }
-
-            if (d.required) {
-                p.requires(id)
+            if (platform == "modrinth") {
+                // CurseForge's dependency model has no version pin field; only Modrinth supports it.
+                def pinVersion = d.version instanceof Map ? d.version[loader] : d.version
+                def spec = { dep ->
+                    dep.slug = depId
+                    if (pinVersion) dep.version = pinVersion
+                }
+                if (d.required) {
+                    p.requires(spec)
+                } else {
+                    p.optional(spec)
+                }
             } else {
-                p.optional(id)
+                if (d.required) {
+                    p.requires(depId)
+                } else {
+                    p.optional(depId)
+                }
             }
         }
     }
