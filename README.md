@@ -61,7 +61,7 @@
     * Expeditions With Partial Result
     * Expeditions With Great Result
     * Expeditions With Successful Result
-* [Cobblemon: Shadowed Hearts (>=2.0.1)](https://modrinth.com/mod/cobblemon-shadowed-hearts)
+* [Cobblemon: Shadowed Hearts (>=2.0.0)](https://modrinth.com/mod/cobblemon-shadowed-hearts)
     * Shadow Pokémon Defeated
     * Shadow Pokémon Caught
     * Shadow Pokémon Purified
