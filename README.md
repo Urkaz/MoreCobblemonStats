@@ -96,20 +96,20 @@ The mod also adds a few fixes and ehnacements to other Cobblemon addons to impro
 <details>
 <summary>Enhancements</summary>
 
-* [Cobblemon (>=1.7.3 <1.8.0)](https://modrinth.com/mod/cobblemon)
+* [Cobblemon](https://modrinth.com/mod/cobblemon)
     * Fixed cobblemon:dex_entries stat incrementing twice on each new entry registered.
-* [CobbleSafari (<=0.3.4)](https://modrinth.com/mod/cobblesafari)
+* [CobbleSafari](https://modrinth.com/mod/cobblesafari)
     * Incubators count for "Pokémon Eggs Hatched".
     * Wild Eggs count for "Pokémon Eggs Collected"
-* [Cobblemon Quick Battle (>=1.3.8)](https://modrinth.com/mod/cobblemon-quick-battle)
+* [Cobblemon Quick Battle](https://modrinth.com/mod/cobblemon-quick-battle)
     * Triggers BATTLE_FAINTED events so other mods could handle the defeat.
-* [Cobblemon: Research Tasks (>=2.0)](https://modrinth.com/mod/cobblemon-research-tasks) (Fabric Only)
+* [Cobblemon: Research Tasks](https://modrinth.com/mod/cobblemon-research-tasks) (Fabric Only)
     * Correctly handles evolution through UI with the Pokémon inside the PokéBall.
-* [Cobblemon Wonder Trade (>=1.2.2)](https://modrinth.com/mod/cobblemon-wonder-trade)
+* [Cobblemon Wonder Trade](https://modrinth.com/mod/cobblemon-wonder-trade)
     * Awards cobblemon:traded stat.
-* [Cobblemon: Shadowed Hearts (1.0.6)](https://modrinth.com/mod/cobblemon-shadowed-hearts)
+* [Cobblemon: Shadowed Hearts](https://modrinth.com/mod/cobblemon-shadowed-hearts)
     * Added an extra check to only trigger Snag if it's a Trainer Pokémon.
-* [Cobblemon Snap (>=1.1.2)](https://modrinth.com/mod/cobblemon-snap)
+* [Cobblemon Snap (1.1.2)](https://modrinth.com/mod/cobblemon-snap)
     * Records Pokémon captured in photos as "Seen" in the base Cobblemon Pokédex.
     * Fixes incorrect shiny odd calculation for Research Bonuses.
 
