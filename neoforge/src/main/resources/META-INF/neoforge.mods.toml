@@ -70,7 +70,7 @@ side = "BOTH"
 [[dependencies.more_cobblemon_stats]]
 modId = "cobblemon_battle_tower"
 type = "optional"
-versionRange = "[1.10.24, )"
+versionRange = "[1.11.24, )"
 ordering = "AFTER"
 side = "BOTH"
 

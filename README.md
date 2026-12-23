@@ -7,7 +7,7 @@
 <details>
 <summary>Stats List</summary>
 
-* [Cobblemon (1.8.0+1.21.1)](https://modrinth.com/mod/cobblemon)
+* [Cobblemon (>=1.8.0)](https://modrinth.com/mod/cobblemon)
     * Poké Balls Thrown
     * Poké Balls Thrown Hit
     * Pokémon Defeated
@@ -15,11 +15,11 @@
     * Pokémon Mega Evolved
     * Pokémon Forme Changes
     * Pokémon Z-Moves Used
-    * Pokémon Pokédex Seen: _(only updated when catching a Pokémon)_
-* [Cobbledollars (2.0.0+Beta-6.1)](https://modrinth.com/mod/cobbledollars)
+    * Pokémon Pokédex Seen
+* [Cobbledollars (>=2.0.0+Beta-6.1)](https://modrinth.com/mod/cobbledollars)
     * Cobbledollars Earned
     * Cobbledollars Lost
-* [CobbleSafari (0.3.5)](https://modrinth.com/mod/cobblesafari)
+* [CobbleSafari (>=0.3.5)](https://modrinth.com/mod/cobblesafari)
     * Hoopa Rings Traversed
     * Safari Expeditions
     * Underground Treasures Found
@@ -28,30 +28,30 @@
         * Distortion World Visits
     * Secret Base Flags Stolen
     * Reward Balloons Looted
-* [Cobblemon Quick Battle (1.3.8)](https://modrinth.com/mod/cobblemon-quick-battle)
+* [Cobblemon Quick Battle (>=1.3.8)](https://modrinth.com/mod/cobblemon-quick-battle)
     * Pokémon Quick Battles
     * Pokémon Quick Battles Won
     * Pokémon Quick Battles Started
-* [Cobblemon Mega Showdown (1.1.2)](https://modrinth.com/mod/cobblemon-mega-showdown)
+* [Cobblemon Mega Showdown (>=1.1.2)](https://modrinth.com/mod/cobblemon-mega-showdown)
     * Pokémon Dynamaxed
     * Pokémon Ultra Burst Used
-* [Cobblemon Rustling Spots (5.0)](https://modrinth.com/mod/cobblemon-rustling-spots)
+* [Cobblemon Rustling Spots (>=5.0)](https://modrinth.com/mod/cobblemon-rustling-spots)
     * Rustling Spots Examined
-* [Cobblemon Marks Quests (1.0.3)](https://www.curseforge.com/minecraft/mc-mods/cobblemon-marks-quests/)
+* [Cobblemon Marks Quests (>=1.0.3)](https://www.curseforge.com/minecraft/mc-mods/cobblemon-marks-quests/)
     * Pokémon Marks Obtained
-* [Cobblemon: Research Tasks (2.0)](https://modrinth.com/mod/cobblemon-research-tasks) (Fabric Only)
+* [Cobblemon: Research Tasks (>=2.0)](https://modrinth.com/mod/cobblemon-research-tasks) (Fabric Only)
     * Taks Completed
     * Entries Completed: _(by claiming the completed reward)_
-* [Cobblemon Ultra-Beasts (4.2)](https://www.curseforge.com/minecraft/mc-mods/cobblemon-ultra-beasts)
+* [Cobblemon Ultra-Beasts (>=4.2)](https://www.curseforge.com/minecraft/mc-mods/cobblemon-ultra-beasts)
     * Ultra Wormholes Entered
-* [Cobblemon Snap (1.1.3)](https://modrinth.com/mod/cobblemon-snap)
+* [Cobblemon Snap (>=1.1.3)](https://modrinth.com/mod/cobblemon-snap)
     * Photos Taken: _(by just taking photos)_
     * Photos Registered: _(photos taken that contained a Pokémon)_
     * Snapdex Entries: _(entries considered "captured" in the Snapdex)_
     * Total Pokémon Captured: _(total count of Pokémon that appeared in photos)_
-* [PokeBike (4.1.1)](https://modrinth.com/mod/pokebike)
+* [PokeBike (>=4.1.1)](https://modrinth.com/mod/pokebike)
     * Distance by Bike
-* [Cobblemon Expeditions (1.8.3)](https://modrinth.com/mod/cobblemon_expeditions)
+* [Cobblemon Expeditions (>=1.8.3)](https://modrinth.com/mod/cobblemon_expeditions)
     * Expeditions Started
     * Expeditions Canceled
     * Expeditions Finished
@@ -59,12 +59,12 @@
     * Expeditions With Partial Result
     * Expeditions With Great Result
     * Expeditions With Successful Result
-* [Cobblemon: Shadowed Hearts (2.0.1)](https://modrinth.com/mod/cobblemon-shadowed-hearts)
+* [Cobblemon: Shadowed Hearts (>=2.0.1)](https://modrinth.com/mod/cobblemon-shadowed-hearts)
     * Shadow Pokémon Defeated
     * Shadow Pokémon Caught
     * Shadow Pokémon Purified
     * Shadow Pokémon Snagged
-* [Cobblemon Battle Tower (1.10.24)](https://modrinth.com/mod/cobblemon-battle-tower)
+* [Cobblemon Battle Tower (>=1.11.24)](https://modrinth.com/mod/cobblemon-battle-tower)
     * Battles Won
     * Battles Lost
     * Runs Forfeited
@@ -72,7 +72,7 @@
     * Total BP Earned
     * Best Win Streak
     * Highest Floor Reached
-* [Cobblemon Wonder Trade (1.2.2)](https://modrinth.com/mod/cobblemon-wonder-trade)
+* [Cobblemon Wonder Trade (>=1.2.2)](https://modrinth.com/mod/cobblemon-wonder-trade)
     * Wonder Trades
 
 </details>
@@ -97,20 +97,20 @@ The mod also adds a few fixes and ehnacements to other Cobblemon addons to impro
 <details>
 <summary>Enhancements</summary>
 
-* [Cobblemon (1.8.0+1.21.1)](https://modrinth.com/mod/cobblemon)
+* [Cobblemon (>=1.8.0)](https://modrinth.com/mod/cobblemon)
     * Fixed cobblemon:dex_entries stat incrementing twice on each new entry registered.
-* [CobbleSafari (0.3.5)](https://modrinth.com/mod/cobblesafari)
+* [CobbleSafari (>=0.3.5)](https://modrinth.com/mod/cobblesafari)
     * Incubators count for "Pokémon Eggs Hatched".
     * Wild Eggs count for "Pokémon Eggs Collected"
-* [Cobblemon Quick Battle (1.3.8)](https://modrinth.com/mod/cobblemon-quick-battle)
+* [Cobblemon Quick Battle (>=1.3.8)](https://modrinth.com/mod/cobblemon-quick-battle)
     * Triggers BATTLE_FAINTED events so other mods could handle the defeat.
-* [Cobblemon: Research Tasks (2.0)](https://modrinth.com/mod/cobblemon-research-tasks) (Fabric Only)
+* [Cobblemon: Research Tasks (>=2.0)](https://modrinth.com/mod/cobblemon-research-tasks) (Fabric Only)
     * Correctly handles evolution through UI with the Pokémon inside the PokéBall.
-* [Cobblemon Wonder Trade (1.2.2)](https://modrinth.com/mod/cobblemon-wonder-trade)
+* [Cobblemon Wonder Trade (>=1.2.2)](https://modrinth.com/mod/cobblemon-wonder-trade)
     * Awards cobblemon:traded stat.
-* [Cobblemon: Shadowed Hearts (2.0.1)](https://modrinth.com/mod/cobblemon-shadowed-hearts)
+* [Cobblemon: Shadowed Hearts (>=2.0.1)](https://modrinth.com/mod/cobblemon-shadowed-hearts)
     * Added an extra check to only trigger Snag if it's a Trainer Pokémon.
-* [Cobblemon Snap (1.1.3)](https://modrinth.com/mod/cobblemon-snap)
+* [Cobblemon Snap (>=1.1.3)](https://modrinth.com/mod/cobblemon-snap)
     * Records Pokémon captured in photos as "Seen" in the base Cobblemon Pokédex.
     * Fixes incorrect shiny odd calculation for Research Bonuses. _(Snap <=1.1.2 only)_
 
