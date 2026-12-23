@@ -4,7 +4,6 @@
   "include-component-in-tag": false,
   "packages": {
     ".": {
-      "last-release-sha": "9aa35bf36814a759e0e5ac0afdd51a32f8dabe35",
       "extra-files": [
         "gradle-version.properties"
       ]
