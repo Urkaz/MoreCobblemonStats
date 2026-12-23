@@ -29,6 +29,9 @@ It the update is to a new major Cobblemon version (like 1.7 -> 1.8):
 * Update all mods all "Runtime Versions" to the latest available for that Cobblemon release.
 * Update all version ranges where needed (some mods may need now pinned versions, while others will need <= instead of >=).
 
+* Set the release please component BEFORE cutting the first release on that branch, not after.
+* From now on, NEVER merge that branch back into main with a plain merge commit. Always use `git merge --squash <branch>` or cherry-pick individual commits or it will break "Release Please" ability to correctly create the changelog and PRs... *sigh*
+
 # Current Mod Versions for 1.8
 
 | Mod | Compile Version | Runtime Version | Declared Minimum |
