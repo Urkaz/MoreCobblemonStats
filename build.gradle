@@ -165,47 +165,47 @@ ext {
             ],
             [
                     id      : "cobblemon",
-                    version : rootProject.cobblemon_display_version,
+                    version : [fabric: rootProject.cobblemon_modrinth_fabric, neoforge: rootProject.cobblemon_modrinth_neoforge],
                     required: true
             ],
             [
                     id      : "cobbledollars",
-                    version : rootProject.cobbledollars_display_version,
+                    version : [fabric: rootProject.cobbledollars_modrinth_fabric, neoforge: rootProject.cobbledollars_modrinth_neoforge],
                     required: false
             ],
             [
                     id      : "cobblemon-quick-battle",
-                    version : rootProject.quickbattle_display_version,
+                    version : [fabric: rootProject.quickbattle_modrinth_fabric, neoforge: rootProject.quickbattle_modrinth_neoforge],
                     required: false
             ],
             [
                     id      : "cobblemon-mega-showdown",
-                    version : rootProject.megashowdown_display_version,
+                    version : [fabric: rootProject.megashowdown_modrinth_fabric, neoforge: rootProject.megashowdown_modrinth_neoforge],
                     required: false
             ],
             [
                     id      : "cobblemon-snap",
-                    version : rootProject.snap_display_version,
+                    version : [fabric: rootProject.snap_modrinth_fabric, neoforge: rootProject.snap_modrinth_neoforge],
                     required: false
             ],
             [
                     id      : "pokebike",
-                    version : rootProject.pokebike_display_version,
+                    version : [fabric: rootProject.pokebike_modrinth_fabric, neoforge: rootProject.pokebike_modrinth_neoforge],
                     required: false
             ],
             [
                     id      : "cobblemon-battle-tower",
-                    version : rootProject.battletower_display_version,
+                    version : [fabric: rootProject.battletower_modrinth_fabric, neoforge: rootProject.battletower_modrinth_neoforge],
                     required: false
             ],
             [
                     id      : "cobblemon-wonder-trade",
-                    version : rootProject.wondertrade_display_version,
+                    version : [fabric: rootProject.wondertrade_modrinth_fabric, neoforge: rootProject.wondertrade_modrinth_neoforge],
                     required: false
             ],
             [
                     id          : "cobblesafari",
-                    version     : rootProject.cobblesafari_display_version,
+                    version     : [fabric: rootProject.cobblesafari_modrinth_fabric, neoforge: rootProject.cobblesafari_modrinth_neoforge],
                     onlyPlatform: "modrinth",
                     required    : false
             ],
@@ -223,24 +223,24 @@ ext {
             [
                     curseforge: "rustling-spots",
                     modrinth  : "cobblemon-rustling-spots",
-                    version   : rootProject.rustlingspots_display_version,
+                    version   : [fabric: rootProject.rustlingspots_modrinth_fabric, neoforge: rootProject.rustlingspots_modrinth_neoforge],
                     required  : false
             ],
             [
                     curseforge: "cobblemon-expeditions",
                     modrinth  : "cobblemon_expeditions",
-                    version   : rootProject.expeditions_display_version,
+                    version   : [fabric: rootProject.expeditions_modrinth_fabric, neoforge: rootProject.expeditions_modrinth_neoforge],
                     required  : false
             ],
             [
                     curseforge: "cobblemon-shadowed-hearts",
                     modrinth  : "cobblemon-shadowed-hearts",
-                    version   : [fabric: rootProject.shadowedhearts_display_version_fabric, neoforge: rootProject.shadowedhearts_display_version_neoforge],
+                    version   : [fabric: rootProject.shadowedhearts_modrinth_fabric, neoforge: rootProject.shadowedhearts_modrinth_neoforge],
                     required  : false
             ],
             [
                     id        : "cobblemon-research-tasks",
-                    version   : rootProject.researchtasks_display_version,
+                    version   : rootProject.researchtasks_modrinth_fabric,
                     onlyLoader: "fabric",
                     required  : false
             ]
