@@ -165,38 +165,47 @@ ext {
             ],
             [
                     id      : "cobblemon",
+                    version : [fabric: rootProject.cobblemon_modrinth_fabric, neoforge: rootProject.cobblemon_modrinth_neoforge],
                     required: true
             ],
             [
                     id      : "cobbledollars",
+                    version : [fabric: rootProject.cobbledollars_modrinth_fabric, neoforge: rootProject.cobbledollars_modrinth_neoforge],
                     required: false
             ],
             [
                     id      : "cobblemon-quick-battle",
+                    version : [fabric: rootProject.quickbattle_modrinth_fabric, neoforge: rootProject.quickbattle_modrinth_neoforge],
                     required: false
             ],
             [
                     id      : "cobblemon-mega-showdown",
+                    version : [fabric: rootProject.megashowdown_modrinth_fabric, neoforge: rootProject.megashowdown_modrinth_neoforge],
                     required: false
             ],
             [
                     id      : "cobblemon-snap",
+                    version : [fabric: rootProject.snap_modrinth_fabric, neoforge: rootProject.snap_modrinth_neoforge],
                     required: false
             ],
             [
                     id      : "pokebike",
+                    version : [fabric: rootProject.pokebike_modrinth_fabric, neoforge: rootProject.pokebike_modrinth_neoforge],
                     required: false
             ],
             [
                     id      : "cobblemon-battle-tower",
+                    version : [fabric: rootProject.battletower_modrinth_fabric, neoforge: rootProject.battletower_modrinth_neoforge],
                     required: false
             ],
             [
                     id      : "cobblemon-wonder-trade",
+                    version : [fabric: rootProject.wondertrade_modrinth_fabric, neoforge: rootProject.wondertrade_modrinth_neoforge],
                     required: false
             ],
             [
                     id          : "cobblesafari",
+                    version     : [fabric: rootProject.cobblesafari_modrinth_fabric, neoforge: rootProject.cobblesafari_modrinth_neoforge],
                     onlyPlatform: "modrinth",
                     required    : false
             ],
@@ -208,25 +217,30 @@ ext {
             [
                     id          : "cobblemon-ultra-beasts",
                     onlyPlatform: "curseforge",
+                    onlyLoader  : "fabric",
                     required    : false
             ],
             [
                     curseforge: "rustling-spots",
                     modrinth  : "cobblemon-rustling-spots",
+                    version   : [fabric: rootProject.rustlingspots_modrinth_fabric, neoforge: rootProject.rustlingspots_modrinth_neoforge],
                     required  : false
             ],
             [
                     curseforge: "cobblemon-expeditions",
                     modrinth  : "cobblemon_expeditions",
+                    version   : [fabric: rootProject.expeditions_modrinth_fabric, neoforge: rootProject.expeditions_modrinth_neoforge],
                     required  : false
             ],
             [
                     curseforge: "cobblemon-shadowed-hearts",
                     modrinth  : "cobblemon-shadowed-hearts",
+                    version   : [fabric: rootProject.shadowedhearts_modrinth_fabric, neoforge: rootProject.shadowedhearts_modrinth_neoforge],
                     required  : false
             ],
             [
                     id        : "cobblemon-research-tasks",
+                    version   : rootProject.researchtasks_modrinth_fabric,
                     onlyLoader: "fabric",
                     required  : false
             ]
@@ -239,17 +253,27 @@ ext {
             if (d.onlyLoader && d.onlyLoader != loader) return
             if (d.excludeLoader && d.excludeLoader == loader) return
 
-            def id = d[platform] ?: d.id
-            if (!id) return
+            def depId = d[platform] ?: d.id
+            if (!depId) return
 
-            if (d.version) {
-                id = "${id}:${d.version}"
-            }
-
-            if (d.required) {
-                p.requires(id)
+            if (platform == "modrinth") {
+                // CurseForge's dependency model has no version pin field; only Modrinth supports it.
+                def pinVersion = d.version instanceof Map ? d.version[loader] : d.version
+                def spec = { dep ->
+                    dep.slug = depId
+                    if (pinVersion) dep.version = pinVersion
+                }
+                if (d.required) {
+                    p.requires(spec)
+                } else {
+                    p.optional(spec)
+                }
             } else {
-                p.optional(id)
+                if (d.required) {
+                    p.requires(depId)
+                } else {
+                    p.optional(depId)
+                }
             }
         }
     }
