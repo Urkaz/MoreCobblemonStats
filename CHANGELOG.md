@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.0.1](https://github.com/Urkaz/MoreCobblemonStats/compare/v2.0.0...v2.0.1) (2026-12-30)
+
+
+### Bug Fixes
+
+* Add missing CobbleSafari texts ([7457722](https://github.com/Urkaz/MoreCobblemonStats/commit/7457722201a520c889261097f4dd9665b94f6623))
+
 ## [2.0.0](https://github.com/Urkaz/MoreCobblemonStats/compare/v1.1.1...v2.0.0) (2026-12-23)
 
 
